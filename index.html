@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tehtävälista</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="app">
+    <h1>Tehtävälista</h1>
+    <form id="taskForm">
+      <input 
+        type="text" 
+        id="taskInput" 
+        placeholder="Kirjoita uusi tehtävä..."
+      />
+      <button type="submit">Lisää</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all">Kaikki</button>
+      <button data-filter="active">Aktiiviset</button>
+      <button data-filter="done">Valmiit</button>
+    </div>
+
+    <ul id="taskList">
+        
+    </ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
